@@ -204,9 +204,9 @@ export const timeline = {
     slideFrames: 8,
     /** Début d'affichage de chaque écran. */
     screens: [
-      { key: 'catalog', from: 420, tap: { frame: 440, x: 0.3, y: 0.42 } },
-      { key: 'product', from: 452, tap: { frame: 472, x: 0.5, y: 0.86 } },
-      { key: 'confirm', from: 482, tap: { frame: 496, x: 0.5, y: 0.86 } },
+      { key: 'catalog', from: 420, tap: { frame: 440, x: 0.296, y: 0.451 } },
+      { key: 'product', from: 452, tap: { frame: 472, x: 0.5, y: 0.855 } },
+      { key: 'confirm', from: 482, tap: { frame: 496, x: 0.5, y: 0.813 } },
     ] as Array<{ key: 'catalog' | 'product' | 'confirm'; from: number; tap: { frame: number; x: number; y: number } }>,
     /** Frame de validation : le fil part de l'écran, whoosh. */
     validateFrame: 496,
