@@ -14,7 +14,9 @@ const entries: Entry[] = [
   { group: 'Marque', path: brand.logo.color, note: 'Logo couleur (signature)' },
   { group: 'Marque', path: brand.logo.white, note: 'Logo blanc (réserve)' },
   ...fonts.files.map((f) => ({ group: 'Marque', path: f.src, note: `Police ${f.family}` })),
-  ...shots.map((s) => ({ group: `Vidéo ${s.scene.toUpperCase()}`, path: s.src, note: `${s.label} — ${s.description}` })),
+  ...shots
+    .filter((s) => !(ui.background && s.id === 'f4-hands-phone'))
+    .map((s) => ({ group: `Vidéo ${s.scene.toUpperCase()}`, path: s.src, note: `${s.label} — ${s.description}` })),
   { group: 'Interface', path: ui.screens.catalog, note: 'Capture réelle : catalogue' },
   { group: 'Interface', path: ui.screens.product, note: 'Capture réelle : produit' },
   { group: 'Interface', path: ui.screens.confirm, note: 'Capture réelle : confirmation' },

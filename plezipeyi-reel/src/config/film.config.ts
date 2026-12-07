@@ -282,7 +282,7 @@ export const shots: ShotConfig[] = [
   f3(3, 'Un frère et une sœur, ou un couple, dans un moment complice'),
   f3(4, 'Un enfant qui fête son anniversaire (bougies, rires)'),
 
-  // SCÈNE 4-A — L'envoi (fond flouté sous le téléphone)
+  // SCÈNE 4-A — L'envoi (fond flouté sous le téléphone, utilisé seulement si ui.background = null)
   {
     id: 'f4-hands-phone',
     label: 'F4-A — hands-phone',
@@ -365,6 +365,13 @@ export const ui = {
     confirm: 'assets/ui/screen-confirm.png',
   },
   phoneFrame: 'assets/ui/phone-frame.png',
+  /**
+   * Fond uni derrière le téléphone (séquence F4-A). null = vidéo f4-hands-phone
+   * floutée à la place.
+   */
+  background: '#EBDFD4' as string | null,
+  /** Fondu d'entrée du fond uni depuis la scène 3 (frames, centré sur timeline.phone.from). */
+  backgroundFadeIn: 8,
   /**
    * Géométrie du mockup. À AJUSTER selon phone-frame.png :
    * `aspect` = hauteur / largeur de l'image, `screen` = position de l'écran

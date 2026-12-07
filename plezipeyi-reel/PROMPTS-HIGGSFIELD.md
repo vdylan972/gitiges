@@ -34,7 +34,6 @@ Une fois générées, envoyer les vidéos avec leur nom (ex. `f2-01`) : elles so
 
 | Plan | Prompt |
 |---|---|
-| **f4-hands-phone** | Close-up of hands holding a smartphone and tapping it, the screen is not visible to the camera, cozy apartment in mainland France, soft window light (ce plan est flouté sous l'interface ; ne jamais générer l'écran de l'app) |
 | **f4-arrival** | A delivery person carrying a parcel arrives at the metal gate of a small concrete Creole house in a residential neighborhood of Martinique, bright afternoon sun, everyday real atmosphere |
 | **f4-door** | From inside a modest Martinique house, a wooden front door opens onto bright daylight, an elderly Afro-Caribbean woman's hand on the handle |
 | **f4-reveal** | Close-up of an elderly woman's hands slowly opening a cardboard gift box on a kitchen table, tissue paper rustling, warm natural light |
