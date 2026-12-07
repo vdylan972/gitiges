@@ -13,13 +13,6 @@ Une fois générées, envoyer les vidéos avec leur nom (ex. `f3-03`) : elles so
 
 ---
 
-## Scène 3 — Les proches (intérieurs martiniquais, chaleur qui monte)
-
-| Plan | Prompt |
-|---|---|
-| **f3-03** | An Afro-Caribbean brother and sister laughing together on a sofa in a modest family home in Martinique, wooden louvered windows, warm late-afternoon light, intimate and natural |
-| **f3-04** | A young Afro-Caribbean child blowing out birthday candles on a homemade cake, family around the table laughing softly, real Martinique home interior, warm evening light |
-
 ## Scène 4 — Le geste
 
 | Plan | Prompt |

@@ -278,8 +278,10 @@ export const shots: ShotConfig[] = [
   { ...f3(1, 'Une mère regarde son téléphone et sourit légèrement', 0.5, 0.3), inPoint: 1 },
   // Rush horizontal (4096 × 2160) : recadré sur le téléphone.
   { ...f3(2, 'Une grand-mère chez elle, lumière naturelle de fin de journée', 0.58, 0.5), inPoint: 2.5 },
-  f3(3, 'Un frère et une sœur, ou un couple, dans un moment complice'),
-  f3(4, 'Un enfant qui fête son anniversaire (bougies, rires)'),
+  // Rush horizontal 3840 × 2160 : une femme loin des siens écrit sur son téléphone.
+  { ...f3(3, 'Une femme, loin, écrit un message sur son téléphone', 0.31, 0.5), inPoint: 1 },
+  // Rush horizontal 3840 × 2160 : la famille réunie lève le téléphone (appel), bouteille qui s'ouvre.
+  { ...f3(4, 'La famille sur le canapé lève le téléphone vers celle qui est loin', 0.2, 0.5), inPoint: 2 },
 
   // SCÈNE 4-A — L'envoi (fond flouté sous le téléphone, utilisé seulement si ui.background = null)
   {
@@ -428,7 +430,38 @@ export const thread = {
   glow: 6,
   f1: { bandTop: 1240, bandBottom: 1480, fragmentsPerCut: 3, opacity: 0.7, drawFrames: 4 },
   f2: { y: 1360, sag: 70, drawFrom: 100, drawTo: 226, fadeOutFrom: 230, fadeOutTo: 246, opacity: 0.75 },
-  f3: { y: 1560, amplitude: 70, before: 14, after: 18, opacity: 0.75 },
+  f3: {
+    y: 1560,
+    amplitude: 70,
+    before: 14,
+    after: 18,
+    opacity: 0.75,
+    /**
+     * « En contact malgré la distance » : le fil part du téléphone de f3-03,
+     * sort du cadre, puis rentre dans f3-04 jusqu'au téléphone de la famille
+     * (petit point lumineux qui voyage + halo à l'arrivée). Positions en px.
+     */
+    contact: {
+      sendShot: 'f3-03',
+      arriveShot: 'f3-04',
+      phoneA: { x: 615, y: 1010 },
+      phoneB: { x: 390, y: 540 },
+      sendFrom: 340,
+      sendTo: 370,
+      arriveFrom: 378,
+      arriveTo: 396,
+      fadeFrom: 402,
+      fadeTo: 416,
+      haloFrames: 16,
+      haloRadius: 90,
+      dotRadius: 7,
+    } as null | {
+      sendShot: string; arriveShot: string;
+      phoneA: { x: number; y: number }; phoneB: { x: number; y: number };
+      sendFrom: number; sendTo: number; arriveFrom: number; arriveTo: number;
+      fadeFrom: number; fadeTo: number; haloFrames: number; haloRadius: number; dotRadius: number;
+    },
+  },
   f4: {
     // Sortie par le haut depuis le bouton de validation.
     exitFrom: 497,
