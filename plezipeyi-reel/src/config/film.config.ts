@@ -237,8 +237,9 @@ const f2 = (n: number, description: string, focalX = 0.5, focalY = 0.5): ShotCon
   scene: 'f2',
   src: `assets/video/f2/f2-0${n}.mp4`,
   description,
-  from: 90 + (n - 1) * 30,
-  durationInFrames: 30,
+  // 3 plans de 50 frames (150 frames de scène).
+  from: 90 + (n - 1) * 50,
+  durationInFrames: 50,
   transitionIn: n === 1 ? 0 : 6,
   focalX,
   focalY,
@@ -269,11 +270,9 @@ export const shots: ShotConfig[] = [
   f1(6, 'Portique ou quai de métro'),
 
   // SCÈNE 2 — La vie vous emmène loin (fondus de 6 frames, ralenti 0.8)
-  f2(1, 'Paris, toits ou vue sur la ville, ciel gris'),
-  f2(2, 'Quai de RER ou de métro en heure de pointe'),
-  f2(3, 'Rue d’une grande ville de l’Hexagone (Lyon, Marseille, Bordeaux…)'),
-  f2(4, 'Fenêtre de bureau ou d’appartement, pluie sur la vitre'),
-  f2(5, 'Silhouette qui marche seule, de dos'),
+  f2(1, 'Hublot d’avion, aile au-dessus des nuages au coucher du soleil (le départ)'),
+  f2(2, 'Paris, foule devant l’Opéra Garnier, ciel gris'),
+  f2(3, 'Fenêtre d’appartement, pluie sur la vitre'),
 
   // SCÈNE 3 — Certaines personnes ne sont jamais vraiment loin (fondus de 8 frames)
   { ...f3(1, 'Une mère regarde son téléphone et sourit légèrement', 0.5, 0.3), inPoint: 1 },
